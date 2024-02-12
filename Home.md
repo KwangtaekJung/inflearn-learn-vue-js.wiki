@@ -53,7 +53,9 @@
   - [MDN Proxy 문서](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Proxy)
   - [MDN DOM 소개 문서](https://developer.mozilla.org/ko/docs/Web/API/Document_Object_Model/Introduction)
 - Reactivity 차이점 - Vue 2 & Vue 3
-
+  - [Vue 2 공식 문서 - Reactivity In Depth](https://v2.vuejs.org/v2/guide/reactivity.html)
+  - [Vue 2 공식 문서 - Reactivity In Depth](https://v2.vuejs.org/v2/guide/reactivity.html)
+  - [Vue 3 공식 문서 - Reactivity 심화](https://vuejs.org/guide/extras/reactivity-in-depth.html#what-is-reactivity)
 
 ## 섹션 2. Vue.js 기본 개념과 문법
 3 강 ∙ 18분
