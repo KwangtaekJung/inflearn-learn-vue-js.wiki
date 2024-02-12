@@ -48,14 +48,12 @@
   - [VSCode Live Server 플러그인](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 
 ## 섹션 1. Vue.js 핵심 동작 원리
-3 강 ∙ 22분
-Vue 3 Reactivity - Proxy 소개
-미리보기
-08:31
-Vue 3 Reactivity - 동작 원리 구현
-07:57
-Reactivity 차이점 - Vue 2 & Vue 3
-05:50
+- Vue 3 Reactivity - Proxy 소개
+- Vue 3 Reactivity - 동작 원리 구현
+  - [MDN Proxy 문서](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Proxy)
+  - [MDN DOM 소개 문서](https://developer.mozilla.org/ko/docs/Web/API/Document_Object_Model/Introduction)
+- Reactivity 차이점 - Vue 2 & Vue 3
+
 
 ## 섹션 2. Vue.js 기본 개념과 문법
 3 강 ∙ 18분
