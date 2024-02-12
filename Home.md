@@ -43,7 +43,9 @@
   - [팀 개발을 위한 Git, GitHub 입문 강의](https://www.inflearn.com/course/%ED%8C%80%EA%B0%9C%EB%B0%9C-%EA%B9%83-%EA%B9%83%ED%97%88%EB%B8%8C)
 
 - Hello World(Vue.js 인스턴스)
-
+  - [learn-vue-js 깃헙 리포지토리](https://github.com/joshua1988/learn-vue-js)
+  - [Vue 라이브러리 CDN 링크](https://vuejs.org/guide/quick-start.html#using-vue-from-cdn)
+  - [VSCode Live Server 플러그인](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 
 ## 섹션 1. Vue.js 핵심 동작 원리
 3 강 ∙ 22분
