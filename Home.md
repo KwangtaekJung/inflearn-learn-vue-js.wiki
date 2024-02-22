@@ -58,13 +58,19 @@
   - [Vue 3 공식 문서 - Reactivity 심화](https://vuejs.org/guide/extras/reactivity-in-depth.html#what-is-reactivity)
 
 ## 섹션 2. Vue.js 기본 개념과 문법
-3 강 ∙ 18분
-Vue Instance
-04:04
-Vue Methods
-09:42
-Vue Directive: v-for
-04:29
+- Vue Instance
+
+- Vue Methods
+  - 인스턴스에서 사용할 수 있는 속성과 API
+    - el: 인스턴스가 그려지는 화면의 시작점
+    - template
+    - data
+    - methods
+    - created
+    - watch
+
+- Vue Directive: v-for
+
 
 ## 섹션 3. Vue.js 컴포넌트
 7 강 ∙ 47분
