@@ -61,33 +61,37 @@
 - Vue Instance
 
 - Vue Methods
-  - 인스턴스에서 사용할 수 있는 속성과 API
+  - [인스턴스에서 사용할 수 있는 속성과 API](https://joshua1988.github.io/vue-camp/vue/instance.html#%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%89%E1%85%B3%E1%84%90%E1%85%A5%E1%86%AB%E1%84%89%E1%85%B3-%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC)
     - el: 인스턴스가 그려지는 화면의 시작점
     - template
     - data
     - methods
     - created
     - watch
+  - `data: function() { }` ==> `data() { }` 으로 줄여서 쓸 수 있다.
 
 - Vue Directive: v-for
 
 
 ## 섹션 3. Vue.js 컴포넌트
-7 강 ∙ 47분
-Vue Component 소개
-02:50
-Vue Component 등록과 표시
-05:25
-Vue Component 통신 방식
-02:37
-Vue Component Props
-08:14
-Event Emit 소개
-06:57
-Event Emit 구현
-05:22
-같은 레벨의 컴포넌트간 데이터 전달 방법
-15:36
+- [Vue Component 소개](https://joshua1988.github.io/vue-camp/vue/components.html#%E1%84%8F%E1%85%A5%E1%86%B7%E1%84%91%E1%85%A9%E1%84%82%E1%85%A5%E1%86%AB%E1%84%90%E1%85%B3-%E1%84%89%E1%85%A2%E1%86%BC%E1%84%89%E1%85%A5%E1%86%BC-%E1%84%8F%E1%85%A9%E1%84%83%E1%85%B3-%E1%84%92%E1%85%A7%E1%86%BC%E1%84%89%E1%85%B5%E1%86%A8)
+  - Component Tree
+
+- Vue Component 등록과 표시
+
+- Vue Component 통신 방식
+  - 상위 컴포넌트 -> 하위 컴포넌트: props 전달 
+  - 하위 컴포넌트 -> 상위 컴포넌트: 이벤트 발생(UI 이벤트가 아닌 컴포넌트 간 통신을 위한 별도의 이벤트이다.)
+
+- Vue Component Props
+
+- Event Emit 소개
+
+- Event Emit 구현
+
+- 같은 레벨의 컴포넌트 간 데이터 전달 방법
+  - AppContents(하위 컴포넌트) -> Root(상위 컴포넌트) : Event Emit
+  - Root(상위 컴포넌트) -> AppHeader(하위 컴포넌트) : props 전달
 
 ## 섹션 4. Vue.js 템플릿 문법
 3 강 ∙ 14분
