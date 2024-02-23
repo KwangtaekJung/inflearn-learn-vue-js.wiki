@@ -94,13 +94,18 @@
   - Root(상위 컴포넌트) -> AppHeader(하위 컴포넌트) : props 전달
 
 ## 섹션 4. Vue.js 템플릿 문법
-3 강 ∙ 14분
-Vue 템플릿 문법(Template Syntax) 소개
-02:43
-Vue 디렉티브: v-if, v-show
-05:03
-Vue 데이터 바인딩: id, class, style
-06:45
+
+- Vue 템플릿 문법(Template Syntax) 소개
+  - 뷰로 화면을 조작하는 방법을 의미
+    - 데이터 바인딩
+    - 디렉티브
+
+- Vue 디렉티브: v-if, v-show
+  - v-show는 false일 경우 화면에 표시되지 않는다.
+
+- Vue 데이터 바인딩: id, class, style
+  - v-bind:class='textClass' (v-bind: ==(축약)==> :)
+  - v-bind:id='sectionId'
 
 ## 섹션 5. Vue CLI: 뷰 프로젝트 생성 도구
 5 강 ∙ 24분
