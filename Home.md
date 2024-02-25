@@ -215,7 +215,7 @@
     - yarn add axios
     - JSONPlaceholder 으로 전송
       - Free fake API for testing and prototyping.
-      - https://jsonplaceholder.typicode.com/users/
+      - https://jsonplaceholder.typicode.com/
 
 - Vue Composition API 코드로 변환하기
 
