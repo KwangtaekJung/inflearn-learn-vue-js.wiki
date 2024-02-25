@@ -104,7 +104,7 @@
   - v-show는 false일 경우 화면에 표시되지 않는다.
 
 - Vue 데이터 바인딩: id, class, style
-  - v-bind:class='textClass' (v-bind: ==(축약)==> :)
+  - v-bind:class='textClass' (`v-bind:class`를 `:class`로 축약 가능)
   - v-bind:id='sectionId'
 
 ## 섹션 5. Vue CLI: 뷰 프로젝트 생성 도구
@@ -169,7 +169,7 @@
   - Vue VSCode Snippets
     - vbc + tab  `기본 코드 자동 완성`
     - vda + tab  ` kye: value 형태로 자동 완성`
-    - v-on:cllick `@click 으로 축약 가능`
+    - v-on:cllick (`v-on:click`를 `@click` 으로 축약 가능)
 
 - Vue 컴포넌트 등록 방법 및 명명 규칙
   ```
@@ -180,7 +180,13 @@
   ```
 
 - 싱글파일 컴포넌트의 props, event emit
-
+  - props
+    - App.vue(`v-bind:appTitle:"message"`) -> AppHeader.vue(`props: ['appTitle']`
+    - <img src="https://github.com/KwangtaekJung/inflearn-learn-vue-js/assets/78452555/5b54c532-953e-4678-bd0c-f0f294ca0b99" width=800>
+  - event emit
+    - AppHeader(버튼 클릭 -> change event 발생 -> event emit) -> App.vue(`v-on:change:"changeMessage") 
+    - ![image](https://github.com/KwangtaekJung/inflearn-learn-vue-js/assets/78452555/86db4a29-6b5d-4867-8c90-9ad9ddaa746d)
+    - ![image](https://github.com/KwangtaekJung/inflearn-learn-vue-js/assets/78452555/72a8235c-2690-4ec9-a425-7e51fdb517d1)
 
 ## 섹션 7. Vue.js 최종 프로젝트
 3 강 ∙ 27분
