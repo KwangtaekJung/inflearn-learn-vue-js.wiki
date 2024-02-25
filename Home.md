@@ -125,8 +125,17 @@
     - [NPM과 Yarn 비교 문서](https://joshua1988.github.io/vue-camp/package-manager/npm-vs-yarn.html)
 
 - Vue 프로젝트 폴더 내용 살펴보기
-  - index.html
-  - main.js
+  - node_modules
+  - public
+    - index.html
+  - src
+    - assets `font, icons, images, css 등, 어플리케이션에서 사용되는 정적 파일이 모여있는 디렉터리`
+    - components
+    - App.vue
+      - <template>
+      - <script>
+      - <style>
+    - main.js `npm run serve 명령어를 통해 뷰를 실행시켰을 때, 가장 먼저 실행되는 JavaScript 파일, Vue 인스턴스를 생성하는 핵심 역할 수행`
   - package.json
 
 - 라이브러리, 파일 임포트 방식 설명
@@ -136,14 +145,24 @@
         - npm install vue
 
 - 페이지 로딩 과정 분석
+  - npm run serve 명령어로 뷰를 실행시키는 순간 main.js 파일이 실행되는데, main.js 파일은 vue를 기반으로 createApp 함수를 실행합니다. 
+  - 그리고 이때 가장 먼저 가지고 오는 것이 통합 컴포넌트인 App.vue 파일인데요.
+  - 이렇게 만들어진 인스턴스를 index.html의 id="app"에다가 mount 하게 되는 것입니다.
+
   - [Vue Loader](https://vue-loader.vuejs.org/)
   - [Loader란?](https://joshua1988.github.io/webpack-guide/concepts/loader.html)
   - [웹팩이란?](https://joshua1988.github.io/webpack-guide/webpack/what-is-webpack.html) 
 
 ## 섹션 6. Vue 싱글 파일 컴포넌트
 - Vue Single File Component 소개
+  - index.html 하나만을 가지고 Vue Application을 구동한다는 것
+  - [싱글 파일 컴포넌트란?](https://joshua1988.github.io/vue-camp/vue/sfc.html)
+  - [웹팩이란?](https://joshua1988.github.io/webpack-guide/webpack/what-is-webpack.html)
+  - [Vue Loader](https://vue-loader.vuejs.org/)
 
 - App 컴포넌트
+  - App.vue의 경우 내부에 여러 컴포넌트들을 불러와서 main.js로 한 번에 넘겨주는 통합 컴포넌트
+  - 컨포넌트에 관한 내용을 1개의 파일에서 관리하는 것을 Single File Component라고 함.
 
 - 싱글 파일 컴포넌트 코드 작성 팁
 
