@@ -219,7 +219,9 @@
       - 참고: [프론트엔드 개발자를 위한 HTTP 프로토콜](https://joshua1988.github.io/web-development/http-part1/)
 
 - Vue Composition API 코드로 변환하기
- - setup() {  }
+  - Component의 재사용성을 극대화시키기 위한 방법 중 하나이다.
+  - Composition API가 Vue3 자체는 아니다.
+  - setup() { ... }
 
 ## 섹션 8. 수업 마무리
 - 강의 내용 정리 및 학습 자료 안내
