@@ -108,17 +108,34 @@
   - v-bind:id='sectionId'
 
 ## 섹션 5. Vue CLI: 뷰 프로젝트 생성 도구
-5 강 ∙ 24분
-Vue CLI 소개 및 설치
-04:57
-Vue 프로젝트 생성 과정 설명 및 서버 실행
-03:25
-Vue 프로젝트 폴더 내용 살펴보기
-05:40
-라이브러리, 파일 임포트 방식 설명
-06:57
-페이지 로딩 과정 분석
-03:56
+
+- Vue CLI 소개 및 설치
+  - `Vue CLI` is in Maintenance Mode
+  - For new porjects, please use create-vue to scaffold `Vite-based projects`.
+  - Vue CLI 설치
+    - npm install -g @vue/cli
+    - npm install -g @vue/cli-service
+  - Vue Project 생성: vue create vue3-cli
+  - 참고 자료
+    - [NPM 소개 문서](https://joshua1988.github.io/webpack-guide/build/node-npm.html#node-js%EC%99%80-npm)
+    - [NPM 무료 강의](https://www.inflearn.com/course/lecture?courseSlug=%ED%94%84%EB%9F%B0%ED%8A%B8%EC%97%94%EB%93%9C-%EC%9B%B9%ED%8C%A9&unitId=37371)
+
+- Vue 프로젝트 생성 과정 설명 및 서버 실행
+  - 자바 스크립트 런타임 환경인 노드(Node.js)의 패키지 관리자
+    - [NPM과 Yarn 비교 문서](https://joshua1988.github.io/vue-camp/package-manager/npm-vs-yarn.html)
+
+- Vue 프로젝트 폴더 내용 살펴보기
+  - index.html
+  - main.js
+    - import: package.json의 dependencies 혹은 devDependencies 내용
+      - npm 으로 라이브러리 설치
+        - npm install vue
+
+
+- 라이브러리, 파일 임포트 방식 설명
+
+- 페이지 로딩 과정 분석
+
 
 ## 섹션 6. Vue 싱글 파일 컴포넌트
 5 강 ∙ 25분
