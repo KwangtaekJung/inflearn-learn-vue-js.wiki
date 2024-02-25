@@ -127,28 +127,30 @@
 - Vue 프로젝트 폴더 내용 살펴보기
   - index.html
   - main.js
+  - package.json
+
+- 라이브러리, 파일 임포트 방식 설명
+  - main.js
     - import: package.json의 dependencies 혹은 devDependencies 내용
       - npm 으로 라이브러리 설치
         - npm install vue
 
-
-- 라이브러리, 파일 임포트 방식 설명
-
 - 페이지 로딩 과정 분석
-
+  - [Vue Loader](https://vue-loader.vuejs.org/)
+  - [Loader란?](https://joshua1988.github.io/webpack-guide/concepts/loader.html)
+  - [웹팩이란?](https://joshua1988.github.io/webpack-guide/webpack/what-is-webpack.html) 
 
 ## 섹션 6. Vue 싱글 파일 컴포넌트
-5 강 ∙ 25분
-Vue Single File Component 소개
-01:57
-App 컴포넌트
-05:35
-싱글 파일 컴포넌트 코드 작성 팁
-05:03
-Vue 컴포넌트 등록 방법 및 명명 규칙
-05:41
-싱글파일 컴포넌트의 props, event emit
-07:04
+- Vue Single File Component 소개
+
+- App 컴포넌트
+
+- 싱글 파일 컴포넌트 코드 작성 팁
+
+- Vue 컴포넌트 등록 방법 및 명명 규칙
+
+- 싱글파일 컴포넌트의 props, event emit
+
 
 ## 섹션 7. Vue.js 최종 프로젝트
 3 강 ∙ 27분
