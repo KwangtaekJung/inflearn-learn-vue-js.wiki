@@ -156,17 +156,28 @@
 ## 섹션 6. Vue 싱글 파일 컴포넌트
 - Vue Single File Component 소개
   - index.html 하나만을 가지고 Vue Application을 구동한다는 것
+  - 컨포넌트에 관한 내용을 1개의 파일에서 관리하는 것을 Single File Component라고 함.
   - [싱글 파일 컴포넌트란?](https://joshua1988.github.io/vue-camp/vue/sfc.html)
   - [웹팩이란?](https://joshua1988.github.io/webpack-guide/webpack/what-is-webpack.html)
   - [Vue Loader](https://vue-loader.vuejs.org/)
 
 - App 컴포넌트
   - App.vue의 경우 내부에 여러 컴포넌트들을 불러와서 main.js로 한 번에 넘겨주는 통합 컴포넌트
-  - 컨포넌트에 관한 내용을 1개의 파일에서 관리하는 것을 Single File Component라고 함.
 
 - 싱글 파일 컴포넌트 코드 작성 팁
+  - 직접 작성하지 않고 plugin을 통해 작성한다.
+  - Vue VSCode Snippets
+    - vbc + tab  `기본 코드 자동 완성`
+    - vda + tab  ` kye: value 형태로 자동 완성`
+    - v-on:cllick `@click 으로 축약 가능`
 
 - Vue 컴포넌트 등록 방법 및 명명 규칙
+  ```
+  '컴포넌트이름': 컴포넌트 내용  
+  => 'app-header': AppHeader
+  => 'AppHeader': AppHeader
+  => AppHeader
+  ```
 
 - 싱글파일 컴포넌트의 props, event emit
 
