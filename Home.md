@@ -216,14 +216,12 @@
     - JSONPlaceholder 으로 전송
       - Free fake API for testing and prototyping.
       - https://jsonplaceholder.typicode.com/
+      - 참고: [프론트엔드 개발자를 위한 HTTP 프로토콜](https://joshua1988.github.io/web-development/http-part1/)
 
 - Vue Composition API 코드로 변환하기
-
-- 참고
-  - [프론트엔드 개발자를 위한 HTTP 프로토콜](https://joshua1988.github.io/web-development/http-part1/)
+ - setup() {  }
 
 ## 섹션 8. 수업 마무리
-
 - 강의 내용 정리 및 학습 자료 안내
 
 
