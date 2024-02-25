@@ -185,20 +185,45 @@
     - <img src="https://github.com/KwangtaekJung/inflearn-learn-vue-js/assets/78452555/5b54c532-953e-4678-bd0c-f0f294ca0b99" width=800>
   - event emit
     - AppHeader(버튼 클릭 -> change event 발생 -> event emit) -> App.vue(`v-on:change:"changeMessage") 
-    - ![image](https://github.com/KwangtaekJung/inflearn-learn-vue-js/assets/78452555/86db4a29-6b5d-4867-8c90-9ad9ddaa746d)
     - ![image](https://github.com/KwangtaekJung/inflearn-learn-vue-js/assets/78452555/72a8235c-2690-4ec9-a425-7e51fdb517d1)
+    - ![image](https://github.com/KwangtaekJung/inflearn-learn-vue-js/assets/78452555/86db4a29-6b5d-4867-8c90-9ad9ddaa746d)
 
 ## 섹션 7. Vue.js 최종 프로젝트
-3 강 ∙ 27분
-프로젝트 생성 및 로그인 폼 UI 구성
-07:00
-폼 이벤트 제어 및 서버로 데이터 전송
-13:14
-Vue Composition API 코드로 변환하기
-07:22
+
+- 프로젝트 생성 및 로그인 폼 UI 구성
+  - [v-model 동작 원리와 한글 처리](https://joshua1988.github.io/web-development/vuejs/v-model-usage/)
+  - [v-model 공식 문서](https://vuejs.org/guide/essentials/forms.html)
+  - [타입스크립트란?](https://joshua1988.github.io/ts/why-ts.html#%ED%83%80%EC%9E%85%EC%8A%A4%ED%81%AC%EB%A6%BD%ED%8A%B8%EB%9E%80)
+
+- 폼 이벤트 제어 및 서버로 데이터 전송
+  - form에서 submit 이벤트(버튼 클릭 혹은 엔터 눌렀을 경우) 발생 시 form이 refresh되면서 입력했던 값이 사라지게 된다.
+  - 이런 기본 form의 기본 동작을 막을 수 있다.
+  - 방법1)
+    ```
+    methods: {
+      submitForm(event) {
+        event.preventDefault();
+        console.log('제출됨')
+      }
+    }
+    ```
+  - 방법2)
+    ```
+    <Form action="" @submit.prevent="submitForm">
+    ```
+  - axios 라이브러리 추가
+    - yarn add axios
+    - JSONPlaceholder 으로 전송
+      - Free fake API for testing and prototyping.
+      - https://jsonplaceholder.typicode.com/users/
+
+- Vue Composition API 코드로 변환하기
+
+- 참고
+  - [프론트엔드 개발자를 위한 HTTP 프로토콜](https://joshua1988.github.io/web-development/http-part1/)
 
 ## 섹션 8. 수업 마무리
-1 강 ∙ 6분
-강의 내용 정리 및 학습 자료 안내
-06:20
+
+- 강의 내용 정리 및 학습 자료 안내
+
 
