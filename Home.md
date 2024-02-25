@@ -225,5 +225,8 @@
 
 ## 섹션 8. 수업 마무리
 - 강의 내용 정리 및 학습 자료 안내
-
+  - [Cracking Vue.js - Composition API 소개 글](https://joshua1988.github.io/vue-camp/reuse/composition.html)
+  - [프런트엔드 개발 도구 Vite](https://vitejs.dev/)
+  - [웹팩 핸드북](https://joshua1988.github.io/webpack-guide/)
+  - [타입스크립트 핸드북](https://joshua1988.github.io/ts/)
 
